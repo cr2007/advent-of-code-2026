@@ -8,5 +8,4 @@ with open("input.txt", encoding="utf-8") as file:
 
 least_common_vals = [key for key, count in line_count.most_common()[:-4:-1]]
 
-# print( line_count.most_common()[:-4:-1] )
 print( math.prod(least_common_vals) )
